@@ -1,5 +1,7 @@
 # OPEN-CORNER-SIGHT
 It's a camera to aim around corners that you can mount to the underbarrel of your rifle, as shrimple as that.
+First iteration of the sight. It does not work as of right now, this is just a template.
+<img width="946" height="697" alt="Screenshot 2026-12-12 100927" src="https://github.com/user-attachments/assets/aed8dbab-e41e-4bb2-ae57-a3164458baa5" />
 
 I'm a gangster that hates expensive guns accessories so I made this absolutely ridiculous thing just because greedy people fucking piss me off. 
 Here's a pic of me with the device:
